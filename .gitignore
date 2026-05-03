@@ -1,0 +1,11 @@
+.idea/
+*.iml
+
+target/
+out/
+
+.DS_Store
+
+.classpath
+.project
+.settings/

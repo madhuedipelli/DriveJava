@@ -1,5 +1,7 @@
 # 🚀 Spring Boot Learning Goal (For FastAPI Developers)
 
+Build tool: Maven multi-module project. See `RUNNING_EACH_PART.md` for run commands.
+
 ## 📌 Objective
 Transition from Python FastAPI to Java Spring Boot and become capable of building **production-grade microservices** with:
 - Clean architecture
